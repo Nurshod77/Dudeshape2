@@ -1,9 +1,3 @@
-*, html {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
 body {
   font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans", Arial, sans-serif;
 }
@@ -16,59 +10,81 @@ header {
   height: 80px;
   background-color: #F9F6F5;
 }
+
 header .logo {
   color: black;
   font-style: italic;
   font-size: 18px;
+  text-decoration: none;
 }
+
 header nav {
   display: flex;
   gap: 25px;
 }
+
 header nav a {
   text-decoration: none;
   color: #222222;
   opacity: 0.7;
   font-weight: 700;
 }
-header div {
+
+header > div {
   display: flex;
   gap: 20px;
 }
-header div img {
+
+header > div img {
   width: 25px;
 }
 
 .hero {
   background-color: #F9F6F5;
-  height: 95vh;
+  min-height: 95vh;
   padding: 50px 80px;
 }
+
 .hero h1 {
   font-size: 40px;
-  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans", Arial, sans-serif;
   padding-bottom: 25px;
 }
+
 .hero p {
   color: #555555;
-  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans", Arial, sans-serif;
   padding-bottom: 30px;
 }
+
 .hero .shop-btn {
   border: none;
   background-color: #402F2C;
   color: white;
-  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans", Arial, sans-serif;
   padding: 10px 30px;
   margin-top: 30px;
+  cursor: pointer;
 }
-.hero .hero-box {
+
+.hero-box {
   display: flex;
   align-items: center;
   gap: 90px;
 }
-.hero .hero-box .hero-img {
+
+.hero-img {
   width: 550px;
+  max-width: 100%;
+}
+
+.arrow-controls {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.arrow-controls img {
+  width: 30px;
+  cursor: pointer;
 }
 
 .logos {
@@ -81,78 +97,106 @@ header div img {
   padding-top: 40px;
   border-bottom: 1px solid #EEEEEE;
   padding-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.logos img {
+  max-width: 120px;
 }
 
 .our-product {
   padding: 50px 100px;
 }
-.our-product .pro-div1 {
+
+.pro-div1 {
   display: flex;
   justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 30px;
 }
-.our-product .pro-div1 h2 {
+
+.pro-div1 h2 {
   padding-bottom: 16px;
   font-size: 35px;
 }
-.our-product .pro-div1 p {
+
+.pro-div1 p {
   color: #555555;
   line-height: 27px;
 }
-.our-product .pro-div1 a {
+
+.pro-div1 a {
   color: black;
   display: flex;
   align-items: center;
   gap: 10px;
+  text-decoration: none;
+  white-space: nowrap;
 }
-.our-product .pro-div1 a img {
+
+.pro-div1 a img {
   width: 20px;
 }
-.our-product .big-our {
+
+.big-our {
   display: flex;
   align-items: center;
   gap: 35px;
-  margin-top: 30px;
   justify-content: center;
+  flex-wrap: wrap;
 }
-.our-product .big-our .cosmic-div {
+
+.cosmic-div {
   border: 1px solid #EEEEEE;
   width: 450px;
+  max-width: 100%;
 }
-.our-product .big-our .cosmic-div img {
-  width: 450px;
+
+.cosmic-div img {
+  width: 100%;
 }
-.our-product .big-our .cosmic-div p {
+
+.cosmic-div > div {
+  padding: 18px 29px;
+}
+
+.cosmic-div h2 {
+  margin-bottom: 10px;
+}
+
+.cosmic-div p {
   font-size: 15px;
   font-weight: 500;
   color: #555555;
   padding-top: 15px;
 }
-.our-product .big-our .btns-price {
+
+.btns-price {
   display: flex;
   gap: 15px;
-  align-items: center;
   margin-top: 20px;
 }
-.our-product .big-our .btns-price h2 {
-  padding-left: 40px;
+
+.btns-price h2 {
+  padding-left: 20px;
 }
-.our-product .big-our .btns-price button:nth-child(1) {
+
+.btns-price button:nth-child(1) {
   border: none;
   background-color: #402F2C;
   color: white;
-  width: 200px;
+  width: 120px;
   height: 44px;
-  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans", Arial, sans-serif;
+  cursor: pointer;
 }
-.our-product .big-our .btns-price button:nth-child(2) {
-  border: none;
+
+.btns-price button:nth-child(2) {
   border: 1px solid rgba(104, 90, 82, 0.4588235294);
-  color: white;
-  width: 200px;
+  width: 140px;
   height: 44px;
   background-color: transparent;
   color: black;
-  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans", Arial, sans-serif;
+  cursor: pointer;
 }
 
 .price {
@@ -162,7 +206,9 @@ header div img {
   gap: 180px;
   justify-content: center;
   align-items: center;
+  flex-wrap: wrap;
 }
+
 .price span {
   display: flex;
   flex-direction: column;
@@ -170,12 +216,14 @@ header div img {
   font-size: 25px;
   text-align: center;
 }
+
 .price h2 {
   border-bottom: 3px solid #222222;
   padding-bottom: 10px;
   width: 130px;
   padding-left: 10px;
 }
+
 .price p {
   color: #555555;
   font-size: 20px;
@@ -184,47 +232,87 @@ header div img {
 .perfect {
   padding: 50px 80px;
 }
-.perfect .perfect-h2 {
+
+.perfect-h2 {
   font-size: 37px;
   padding-bottom: 10px;
 }
-.perfect .perfect-box {
+
+.perfect-box {
   display: flex;
   gap: 80px;
   align-items: center;
+  margin-bottom: 40px;
 }
-.perfect .perfect-box img {
+
+.perfect-box img {
   width: 400px;
+  max-width: 100%;
+}
+
+.perfect-card {
+  flex: 1;
+}
+
+.column {
+  margin-top: 20px;
+}
+
+.column h2 {
+  margin-bottom: 10px;
+}
+
+.column > div {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.column img {
+  width: 20px !important;
 }
 
 footer {
   background-color: #FAFAFA;
   padding: 70px 80px;
 }
-footer .ft-div1 {
+
+.ft-div1 {
   display: flex;
   justify-content: space-between;
   align-items: center;
   border-bottom: 2px solid #DDDDDD;
   padding-bottom: 50px;
 }
-footer .ft-div1 h2 {
+
+.ft-div1 h2 {
   font-size: 30px;
   font-weight: 530;
 }
-footer .ft-div1 input {
+
+.ft-div1 > div {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.ft-div1 input {
   color: #555555;
   padding: 10px 40px;
+  border: 1px solid #ddd;
 }
-footer .ft-div1 button {
+
+.ft-div1 button {
   border: none;
   background-color: #402F2C;
   color: white;
   padding: 9px 30px;
-  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans", Arial, sans-serif;
   font-size: 16px;
+  cursor: pointer;
 }
-footer .ft-bottom {
+
+.ft-bottom {
   padding-top: 40px;
   padding: 50px 80px;
   display: flex;
@@ -232,37 +320,220 @@ footer .ft-bottom {
   justify-content: center;
   gap: 160px;
 }
-footer .ft-bottom .ft-box {
+
+.ft-box {
   display: flex;
   flex-direction: column;
   gap: 20px;
 }
-footer .ft-bottom .ft-box a {
+
+.ft-box a {
   font-size: 30px;
   font-style: italic;
   color: black;
+  text-decoration: none;
 }
-footer .ft-bottom .ft-box p {
+
+.ft-box h3 {
+  margin-bottom: 5px;
+}
+
+.ft-box p {
   color: #555555;
   line-height: 24px;
 }
-footer .ft-bottom .icons-ft {
+
+.icons-ft {
   display: flex;
   gap: 20px;
 }
-footer .ft-bottom .icons-ft img {
+
+.icons-ft img {
   transition: 0.3s ease;
   filter: brightness(1);
   width: 17px;
+  cursor: pointer;
 }
-footer .ft-bottom .icons-ft img:hover {
+
+.icons-ft img:hover {
   filter: brightness(1.4) contrast(1.2);
 }
-footer .by-make {
+
+.by-make {
   color: #555555;
   text-align: center;
   opacity: 0.6;
   padding-top: 50px;
+}
+
+@media (max-width: 768px) {
+  header {
+    padding: 12px 15px;
+    height: auto;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  header nav {
+    order: 3;
+    width: 100%;
+    justify-content: space-around;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  header nav a {
+    font-size: 14px;
+  }
+  .hero {
+    padding: 30px 20px;
+    min-height: auto;
+  }
+  .hero h1 {
+    font-size: 28px;
+  }
+  .hero h1 br {
+    display: none;
+  }
+  .hero p br {
+    display: none;
+  }
+  .hero-box {
+    flex-direction: column;
+    gap: 30px;
+  }
+  .hero-img {
+    width: 100%;
+  }
+  .arrow-controls {
+    margin-top: 20px;
+  }
+  .logos {
+    margin: 40px 20px;
+    gap: 30px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+  }
+  .logos img {
+    max-width: 80px;
+  }
+  .our-product {
+    padding: 30px 20px;
+  }
+  .pro-div1 {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .pro-div1 h2 {
+    font-size: 28px;
+  }
+  .pro-div1 p br {
+    display: none;
+  }
+  .cosmic-div {
+    width: 100%;
+  }
+  .cosmic-div p br {
+    display: none;
+  }
+  .btns-price {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .btns-price button {
+    width: 100% !important;
+  }
+  .btns-price h2 {
+    padding-left: 0;
+    text-align: center;
+  }
+  .price {
+    padding: 30px 20px;
+    gap: 40px;
+  }
+  .price span {
+    font-size: 20px;
+  }
+  .price h2 {
+    width: 100px;
+  }
+  .perfect {
+    padding: 30px 20px;
+  }
+  .perfect-h2 {
+    font-size: 28px;
+  }
+  .perfect-h2 br {
+    display: none;
+  }
+  .perfect-box {
+    flex-direction: column;
+    gap: 30px;
+  }
+  .perfect-box:nth-child(3) {
+    flex-direction: column-reverse;
+  }
+  .perfect-box img {
+    width: 100%;
+  }
+  .perfect-card p br {
+    display: none;
+  }
+  footer {
+    padding: 40px 20px;
+  }
+  .ft-div1 {
+    flex-direction: column;
+    gap: 25px;
+    align-items: flex-start;
+  }
+  .ft-div1 h2 {
+    font-size: 24px;
+  }
+  .ft-div1 > div {
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+  }
+  .ft-div1 input {
+    width: 100%;
+    padding: 10px 20px;
+  }
+  .ft-div1 button {
+    width: 100%;
+  }
+  .ft-bottom {
+    padding: 30px 0;
+    flex-direction: column;
+    gap: 40px;
+  }
+  .ft-box p br {
+    display: none;
+  }
+}
+@media (max-width: 480px) {
+  header .logo {
+    font-size: 16px;
+  }
+  header > div img {
+    width: 20px;
+  }
+  .hero h1 {
+    font-size: 24px;
+  }
+  .hero .shop-btn {
+    width: 100%;
+  }
+  .pro-div1 h2 {
+    font-size: 24px;
+  }
+  .perfect-h2 {
+    font-size: 24px;
+  }
+  .price span {
+    font-size: 18px;
+  }
+  .ft-div1 h2 {
+    font-size: 20px;
+  }
 }
 
 /*# sourceMappingURL=output.css.map */
